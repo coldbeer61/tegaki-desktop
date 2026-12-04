@@ -1,4 +1,4 @@
-node_modules
-dist
+node_modules/
+dist/
 renderer/tegaki.js
 renderer/tegaki.css
