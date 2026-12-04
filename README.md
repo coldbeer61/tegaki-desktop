@@ -1,8 +1,4 @@
-### tegaki.js
-
-Painter app in JavaScript.  
-
-[Demo](https://desuwa.github.io/tegaki.html)
+### tegaki.js-desktop
 
 Notes on tablet support:
 - Pen pressure works on Linux with google chrome. But doesn't work with firefox
@@ -10,38 +6,9 @@ Notes on tablet support:
 
 #### Usage
 
-```javascript
-Tegaki.open({
-  // when the user clicks on Finish
-  onDone: function() {
-    var w = window.open('');
-    
-    // Tegaki.flatten() returns a <canvas>
-    Tegaki.flatten().toBlob(
-      function(b) { w.location = URL.createObjectURL(b); },
-      'image/png'
-    );
-  },
-  // when the user clicks on Cancel
-  onCancel: function() { console.log('Closing...')},
-  
-  // initial canvas size
-  width: 380,
-  height: 380
-});
-```
+The exe is a self-contained program and its ready to use
 
-It's possible to generate animated replays of drawings alongside the image itself.  
-To do so, pass the `saveReplay: true` parameter to Tegaki.open.  
-To get the replay data, call `Tegaki.replayRecorder.toBlob()` in your `onDone` callback.  
-
-To watch a replay, start tegaki.js in replay mode:  
-```javascript
-Tegaki.open({
-  replayMode: true,
-  replayURL: 'https://path/to/replay.tgkr' // Store replay files preferably with the .tgkr extension
-});
-```
+for any clarification visit the original repo at: https://github.com/desuwa/tegaki 
 
 #### Building
 
